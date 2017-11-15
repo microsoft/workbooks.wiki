@@ -1,4 +1,4 @@
-## Workbooks client/agent communication model
+## Workbooks Client ⇄ Agent Communication Model
 
 Workbooks uses HTTP as the communications model between the client running on your computer,
 and the agents running inside our workbook apps, either alongside the client on the same
@@ -13,13 +13,13 @@ The client web server starts as soon as the client does. It has two jobs:
      CSS, and also load resources from NuGet packages! [Workbooks integrations][integrations]
      can ship both agent-side and client-side integrations&mdash;the latter are loaded
      via the client web server.
+
   2. It also serves as a way for agents to identify themselves to the client. When a
      workbook is started, we don't always know how to connect to the agent, but we **can**
      tell the agent how to connect to us. This initial connection from the agent to the client
      gives us a URI we can use to connect to the agent.
-     
 
-### The Agent server
+### The Agent Server
 
 The agent server starts once the workbook app starts up&mdash;it is the main
 entry point for everything that the client does on the agent. It exposes a simple
@@ -52,6 +52,7 @@ For the Windows client, and for agents running on Windows, we ran into multiple 
      far as it's concerned, we're talking to a closed port, as the agent isn't listening
      on IPv6. For various reasons, we couldn't change the agents or tunnels&mdash;we had
      to change the server to be explicit about using IPv4.
+
   2. However, the `HttpListener` on Windows has limitations on ports and prefixes, and
      these changed in the Windows 10 timeframe. On previous versions of Windows, you
      can't bind to `127.0.0.1`, only `localhost`, whereas on Windows 10, you're able
