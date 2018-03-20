@@ -18,21 +18,21 @@ The native UI (WPF on Windows and Cocoa on macOS) workbook outline tree to the l
 
 ### Windows
 
-[[Screenshots/Windows/Workbook-Tab.png|Workbook Surface Tab on Windows]]
+> [[Screenshots/Windows/Workbook-Tab.png]]
 
 ### macOS
 
-![](Screenshots/Mac/Workbook-Tab.png "Workbook Surface Tab on Windows")
+> [[Screenshots/Mac/Workbook-Tab.png]]
 
 ## Tab 2: View Inspector
 
 ### Windows
 
-![](Screenshots/Windows/View-Inspector-Tab.png "View Inspector Tab on Windows")
+> [[Screenshots/Windows/View-Inspector-Tab.png]]
 
 ### macOS
 
-![](Screenshots/Mac/View-Inspector-Tab.png "View Inspector Tab on macOS")
+> [[Screenshots/Mac/View-Inspector-Tab.png]]
 
 ## Auxiliary Dialogs
 
@@ -42,37 +42,37 @@ All other dialogs and windows in both the macOS and Windows apps should be teste
 
 #### _File → New_:
 
-> ![](Screenshots/Windows/New-Workbook.png "New Workbook")
+> [[Screenshots/Windows/New-Workbook.png]]
 
 #### _File → Add Package_:
 
-> ![](Screenshots/Windows/Add-Package.png "Add NuGet Package")
+> [[Screenshots/Windows/Add-Package.png]]
 
 #### _Tools → Preferences_:
 
-> ![](Screenshots/Windows/Preferences.png "Preferences")
+> [[Screenshots/Windows/Preferences.png]]
 
 #### _Help → About Xamarin Workbooks_:
 
-> ![](Screenshots/Windows/About.png "About Box")
+> [[Screenshots/Windows/About.png]]
 
 ### macOS
 
 #### _File → New_:
 
-> ![](Screenshots/Windows/New-Workbook.png "New Workbook")
+> [[Screenshots/Windows/New-Workbook.png]]
 
 #### _File → Add NuGet Package_:
 
-> ![](Screenshots/Windows/Add-Package.png "Add NuGet Package")
+> [[Screenshots/Windows/Add-Package.png]]
 
 #### _Xamarin Workbooks → Preferences_:
 
-> ![](Screenshots/Windows/Preferences.png "Preferences")
+> [[Screenshots/Windows/Preferences.png]]
 
 #### _Xamarin Workbooks → About Xamarin Workbooks_:
 
-> ![](Screenshots/Windows/About.png "About Box")
+> [[Screenshots/Windows/About.png]]
 
 ## Workbooks Agent Apps: _Do Not Test_
 
@@ -81,6 +81,6 @@ The "agent apps" are external apps that are driven by UI code as authored by an 
 A tree-hierarchy and "exploded" 3D representation of these windows is the main focus of the _View Inspector_ tab.
 
 
-> ![](Screenshots/Mac/Agent-App.png "Sample Agent App on macOS")
+> [[Screenshots/Mac/Agent-App.png]]
 
-> ![](Screenshots/Windows/Agent-App.png "Sample Agent App on Windows")
+> [[Screenshots/Windows/Agent-App.png]]
