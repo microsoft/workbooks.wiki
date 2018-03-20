@@ -26,6 +26,12 @@ The native UI (WPF on Windows and Cocoa on macOS) workbook outline tree to the l
 
 ## Tab 2: View Inspector
 
+The property inspector on the right side of the view inspector tab is a component that the Workbooks & Inspector team does not own.
+
+It will receive its own specific accessibility testing outside of the Workbooks & Inspector testing scope.
+
+Eventually, Workbooks & Inspector will inherit any fixes and improvements made to the property inspector as a result of the separate testing pass.
+
 ### Windows
 
 [[Testing/Screenshots/Windows/View-Inspector-Tab.png]]
