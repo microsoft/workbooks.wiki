@@ -18,7 +18,7 @@ The native UI (WPF on Windows and Cocoa on macOS) workbook outline tree to the l
 
 ### Windows
 
-![](Screenshots/Windows/Workbook-Tab.png "Workbook Surface Tab on Windows")
+[[Screenshots/Windows/Workbook-Tab.png]]
 
 ### macOS
 
