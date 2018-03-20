@@ -66,19 +66,19 @@ All other dialogs and windows in both the macOS and Windows apps should be teste
 
 #### _File → New_:
 
-[[Testing/Screenshots/Windows/New-Workbook.png]]
+[[Testing/Screenshots/Mac/New-Workbook.png]]
 
 #### _File → Add NuGet Package_:
 
-[[Testing/Screenshots/Windows/Add-Package.png]]
+[[Testing/Screenshots/Mac/Add-Package.png]]
 
 #### _Xamarin Workbooks → Preferences_:
 
-[[Testing/Screenshots/Windows/Preferences.png]]
+[[Testing/Screenshots/Mac/Preferences.png]]
 
 #### _Xamarin Workbooks → About Xamarin Workbooks_:
 
-[[Testing/Screenshots/Windows/About.png]]
+[[Testing/Screenshots/Mac/About.png]]
 
 ## Workbooks Agent Apps: _Do Not Test_
 
@@ -86,7 +86,6 @@ The "agent apps" are external apps that are driven by UI code as authored by an 
 
 A tree-hierarchy and "exploded" 3D representation of these windows is the main focus of the _View Inspector_ tab.
 
+[[Testing/Screenshots/Windows/Agent-App.png]]
 
 [[Testing/Screenshots/Mac/Agent-App.png]]
-
-[[Testing/Screenshots/Windows/Agent-App.png]]
